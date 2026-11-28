@@ -160,6 +160,23 @@
     "added": "2026-11-17",
     "note": "rappresentativo: l'utente non ha l'etichetta del prodotto effettivo"
   },
+  "patate_crudo": {
+    "name": "Patate (Selenella)",
+    "state": "crudo",
+    "source": "off:8030534100206",
+    "per100g": {
+      "kcal": 72.0,
+      "protein": 2.0,
+      "carbs": 16.0,
+      "fat": 0.1,
+      "fiber": 1.8,
+      "sugar": 1.0,
+      "sodium_mg": 0
+    },
+    "aliases": [],
+    "added": "2026-11-28",
+    "note": "rappresentativo: patate fresche generiche, non la marca effettiva"
+  },
   "pollo_petto_crudo": {
     "name": "Fettine sottili di petto di pollo",
     "state": "crudo",

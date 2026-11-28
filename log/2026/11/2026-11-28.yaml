@@ -118,3 +118,16 @@ meals:
       sugar: 0.0
       sodium_mg: 0
     source: off:8001120641014
+  - food_id: patate_crudo
+    name: Patate (Selenella)
+    state: crudo
+    grams: 300
+    values:
+      kcal: 216
+      protein: 6.0
+      carbs: 48.0
+      fat: 0.3
+      fiber: 5.4
+      sugar: 3.0
+      sodium_mg: 0
+    source: off:8030534100206
