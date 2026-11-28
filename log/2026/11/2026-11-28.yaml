@@ -66,3 +66,16 @@ meals:
       sugar: 1.7
       sodium_mg: 0
     source: off:8588006485622
+  - food_id: yogurt_greco_0
+    name: Yogurt greco Total 0% (Fage)
+    state: n/a
+    grams: 150
+    values:
+      kcal: 81
+      protein: 15.4
+      carbs: 4.5
+      fat: 0.0
+      fiber: null
+      sugar: 4.5
+      sodium_mg: 60
+    source: off:5201054017616
