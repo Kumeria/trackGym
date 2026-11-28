@@ -1,0 +1,68 @@
+date: '2026-11-28'
+meals:
+  cena:
+  - food_id: pane_rosetta
+    name: Rosetta (Lidl)
+    state: n/a
+    grams: 400
+    values:
+      kcal: 1136
+      protein: 38.8
+      carbs: 218.8
+      fat: 8.4
+      fiber: null
+      sugar: 12.8
+      sodium_mg: 2064
+    source: off:4750621000000004000000
+  - food_id: pollo_petto_crudo
+    name: Fettine sottili di petto di pollo
+    state: crudo
+    grams: 300
+    values:
+      kcal: 312
+      protein: 69.0
+      carbs: 1.5
+      fat: 3.9
+      fiber: null
+      sugar: 1.5
+      sodium_mg: 120
+    source: off:2323156006206
+  - food_id: olio_evo
+    name: Olio extra vergine di oliva (Coop)
+    state: n/a
+    grams: 15
+    values:
+      kcal: 124
+      protein: 0.0
+      carbs: 0.0
+      fat: 13.8
+      fiber: null
+      sugar: 0.0
+      sodium_mg: 0
+    source: off:8001120641014
+  - food_id: cioccolato_fondente_74
+    name: Fondente extra 74% premium (Despar)
+    state: n/a
+    grams: 10
+    values:
+      kcal: 59
+      protein: 0.9
+      carbs: 3.3
+      fat: 4.5
+      fiber: 1.0
+      sugar: 2.7
+      sodium_mg: 2
+    source: off:8001300803843
+  - food_id: true_whey_cioccolato_gymbeam
+    name: True Whey Cioccolato (GymBeam)
+    state: n/a
+    grams: 30
+    values:
+      kcal: 118
+      protein: 22.0
+      carbs: 3.7
+      fat: 1.7
+      fiber: 1.0
+      sugar: 1.7
+      sodium_mg: 0
+    source: off:8588006485622

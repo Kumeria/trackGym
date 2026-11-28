@@ -41,6 +41,23 @@
     "added": "2026-11-17",
     "note": "polpa senza buccia"
   },
+  "cioccolato_fondente_74": {
+    "name": "Fondente extra 74% premium (Despar)",
+    "state": "n/a",
+    "source": "off:8001300803843",
+    "per100g": {
+      "kcal": 592.0,
+      "protein": 8.8,
+      "carbs": 33.0,
+      "fat": 45.0,
+      "fiber": 9.8,
+      "sugar": 27.0,
+      "sodium_mg": 20
+    },
+    "aliases": [],
+    "added": "2026-11-28",
+    "note": "rappresentativo: fondente 74% generico, non la marca effettiva"
+  },
   "crema_arachidi_100": {
     "name": "Crema 100% Arachidi (Conad)",
     "state": "n/a",
