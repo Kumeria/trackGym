@@ -79,3 +79,42 @@ meals:
       sugar: 4.5
       sodium_mg: 60
     source: off:5201054017616
+  - food_id: banana
+    name: 'Banana (USDA: Bananas, raw)'
+    state: crudo
+    grams: 210
+    values:
+      kcal: 187
+      protein: 2.3
+      carbs: 47.9
+      fat: 0.7
+      fiber: 5.5
+      sugar: null
+      sodium_mg: 2
+    source: usda:173944
+  - food_id: pollo_petto_crudo
+    name: Fettine sottili di petto di pollo
+    state: crudo
+    grams: 200
+    values:
+      kcal: 208
+      protein: 46.0
+      carbs: 1.0
+      fat: 2.6
+      fiber: null
+      sugar: 1.0
+      sodium_mg: 80
+    source: off:2323156006206
+  - food_id: olio_evo
+    name: Olio extra vergine di oliva (Coop)
+    state: n/a
+    grams: 15
+    values:
+      kcal: 124
+      protein: 0.0
+      carbs: 0.0
+      fat: 13.8
+      fiber: null
+      sugar: 0.0
+      sodium_mg: 0
+    source: off:8001120641014
