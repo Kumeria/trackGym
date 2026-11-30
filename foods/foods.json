@@ -75,6 +75,40 @@
     "added": "2026-11-17",
     "note": "rappresentativo: l'utente non ha l'etichetta del prodotto effettivo"
   },
+  "grana_padano": {
+    "name": "Grana Padano DOP rallado/ralado (LIDL)",
+    "state": "n/a",
+    "source": "off:4056489192923",
+    "per100g": {
+      "kcal": 398.0,
+      "protein": 33.0,
+      "carbs": 0.0,
+      "fat": 29.0,
+      "fiber": 0.0,
+      "sugar": 0.0,
+      "sodium_mg": 600
+    },
+    "aliases": [],
+    "added": "2026-11-30",
+    "note": "rappresentativo: Grana Padano DOP generico"
+  },
+  "granola_protein_prozis": {
+    "name": "Protein Granola Original (Prozis)",
+    "state": "n/a",
+    "source": "off:5600961112535",
+    "per100g": {
+      "kcal": 419.0,
+      "protein": 26.0,
+      "carbs": 51.0,
+      "fat": 11.0,
+      "fiber": null,
+      "sugar": 15.0,
+      "sodium_mg": 160
+    },
+    "aliases": [],
+    "added": "2026-11-30",
+    "note": "rappresentativo: gusto Original, gusto effettivo non specificato"
+  },
   "latte_ps": {
     "name": "Latte PARZIALMENTE SCREMATO (Granarolo)",
     "state": "n/a",
@@ -193,6 +227,23 @@
     "aliases": [],
     "added": "2026-11-17",
     "note": "rappresentativo: l'utente non ha l'etichetta del prodotto effettivo"
+  },
+  "tacchino_petto_crudo": {
+    "name": "Tacchino Fesa a Fette (AIA)",
+    "state": "crudo",
+    "source": "off:2230010003571",
+    "per100g": {
+      "kcal": 106.0,
+      "protein": 24.0,
+      "carbs": 0.0,
+      "fat": 1.1,
+      "fiber": null,
+      "sugar": 0.0,
+      "sodium_mg": 60
+    },
+    "aliases": [],
+    "added": "2026-11-30",
+    "note": "rappresentativo: fesa di tacchino cruda, non la marca effettiva"
   },
   "true_whey_cioccolato_gymbeam": {
     "name": "True Whey Cioccolato (GymBeam)",

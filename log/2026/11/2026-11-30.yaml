@@ -1,0 +1,201 @@
+date: '2026-11-30'
+meals:
+  colazione:
+  - food_id: pane_rosetta
+    name: Rosetta (Lidl)
+    state: n/a
+    grams: 120
+    values:
+      kcal: 341
+      protein: 11.6
+      carbs: 65.6
+      fat: 2.5
+      fiber: null
+      sugar: 3.8
+      sodium_mg: 619
+    source: off:4750621000000004000000
+  - food_id: crema_arachidi_100
+    name: Crema 100% Arachidi (Conad)
+    state: n/a
+    grams: 10
+    values:
+      kcal: 60
+      protein: 2.8
+      carbs: 1.7
+      fat: 4.6
+      fiber: 0.3
+      sugar: 0.5
+      sodium_mg: 0
+    source: off:8003170093157
+  - food_id: yogurt_greco_0
+    name: Yogurt greco Total 0% (Fage)
+    state: n/a
+    grams: 150
+    values:
+      kcal: 81
+      protein: 15.4
+      carbs: 4.5
+      fat: 0.0
+      fiber: null
+      sugar: 4.5
+      sodium_mg: 60
+    source: off:5201054017616
+  - food_id: banana
+    name: 'Banana (USDA: Bananas, raw)'
+    state: crudo
+    grams: 120
+    values:
+      kcal: 107
+      protein: 1.3
+      carbs: 27.4
+      fat: 0.4
+      fiber: 3.1
+      sugar: null
+      sodium_mg: 1
+    source: usda:173944
+  pranzo:
+  - food_id: pane_rosetta
+    name: Rosetta (Lidl)
+    state: n/a
+    grams: 200
+    values:
+      kcal: 568
+      protein: 19.4
+      carbs: 109.4
+      fat: 4.2
+      fiber: null
+      sugar: 6.4
+      sodium_mg: 1032
+    source: off:4750621000000004000000
+  - food_id: tacchino_petto_crudo
+    name: Tacchino Fesa a Fette (AIA)
+    state: crudo
+    grams: 240
+    values:
+      kcal: 254
+      protein: 57.6
+      carbs: 0.0
+      fat: 2.6
+      fiber: null
+      sugar: 0.0
+      sodium_mg: 144
+    source: off:2230010003571
+  - food_id: olio_evo
+    name: Olio extra vergine di oliva (Coop)
+    state: n/a
+    grams: 15
+    values:
+      kcal: 124
+      protein: 0.0
+      carbs: 0.0
+      fat: 13.8
+      fiber: null
+      sugar: 0.0
+      sodium_mg: 0
+    source: off:8001120641014
+  cena:
+  - food_id: pasta_semola_crudo
+    name: Spaghetti n.5 (Barilla)
+    state: crudo
+    grams: 180
+    values:
+      kcal: 646
+      protein: 23.4
+      carbs: 127.8
+      fat: 3.6
+      fiber: 5.4
+      sugar: 6.3
+      sodium_mg: 7
+    source: off:8076809540483
+  - food_id: pollo_petto_crudo
+    name: Fettine sottili di petto di pollo
+    state: crudo
+    grams: 200
+    values:
+      kcal: 208
+      protein: 46.0
+      carbs: 1.0
+      fat: 2.6
+      fiber: null
+      sugar: 1.0
+      sodium_mg: 80
+    source: off:2323156006206
+  - food_id: olio_evo
+    name: Olio extra vergine di oliva (Coop)
+    state: n/a
+    grams: 10
+    values:
+      kcal: 82
+      protein: 0.0
+      carbs: 0.0
+      fat: 9.2
+      fiber: null
+      sugar: 0.0
+      sodium_mg: 0
+    source: off:8001120641014
+  - food_id: grana_padano
+    name: Grana Padano DOP rallado/ralado (LIDL)
+    state: n/a
+    grams: 10
+    values:
+      kcal: 40
+      protein: 3.3
+      carbs: 0.0
+      fat: 2.9
+      fiber: 0.0
+      sugar: 0.0
+      sodium_mg: 60
+    source: off:4056489192923
+  snack:
+  - food_id: granola_protein_prozis
+    name: Protein Granola Original (Prozis)
+    state: n/a
+    grams: 80
+    values:
+      kcal: 335
+      protein: 20.8
+      carbs: 40.8
+      fat: 8.8
+      fiber: null
+      sugar: 12.0
+      sodium_mg: 128
+    source: off:5600961112535
+  - food_id: yogurt_greco_0
+    name: Yogurt greco Total 0% (Fage)
+    state: n/a
+    grams: 200
+    values:
+      kcal: 108
+      protein: 20.6
+      carbs: 6.0
+      fat: 0.0
+      fiber: null
+      sugar: 6.0
+      sodium_mg: 80
+    source: off:5201054017616
+  - food_id: banana
+    name: 'Banana (USDA: Bananas, raw)'
+    state: crudo
+    grams: 110
+    values:
+      kcal: 98
+      protein: 1.2
+      carbs: 25.1
+      fat: 0.4
+      fiber: 2.9
+      sugar: null
+      sodium_mg: 1
+    source: usda:173944
+  - food_id: crema_arachidi_100
+    name: Crema 100% Arachidi (Conad)
+    state: n/a
+    grams: 10
+    values:
+      kcal: 60
+      protein: 2.8
+      carbs: 1.7
+      fat: 4.6
+      fiber: 0.3
+      sugar: 0.5
+      sodium_mg: 0
+    source: off:8003170093157
